@@ -1,0 +1,84 @@
+/* Local font fallbacks for Inter */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: url('data:font/woff2;base64,') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  ascent-override: 90.20%;
+  descent-override: 22.48%;
+  line-gap-override: 0.00%;
+}
+
+/* System font stack optimized for different platforms */
+.font-system {
+  font-family: 
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    "Noto Sans",
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol",
+    "Noto Color Emoji";
+}
+
+/* Monospace system stack */
+.font-mono-system {
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    "SF Mono",
+    Monaco,
+    Inconsolata,
+    "Roboto Mono",
+    "Noto Sans Mono",
+    "Ubuntu Mono",
+    monospace;
+}
+
+/* Font loading states */
+.fonts-loading {
+  font-family: 
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.fonts-loaded {
+  transition: font-family 0.3s ease;
+}
+
+/* Use system fonts when Google Fonts fail */
+.use-system-fonts * {
+  font-family: 
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif !important;
+}
+
+.use-system-fonts .font-mono,
+.use-system-fonts code,
+.use-system-fonts pre {
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    "SF Mono",
+    Monaco,
+    Inconsolata,
+    "Roboto Mono",
+    monospace !important;
+}
